@@ -1,0 +1,8 @@
+{{-- Editor de hero. Requiere en el formulario Livewire: $content, addItem(campo), removeItem(campo, índice). --}}
+<div class="space-y-4">
+    <div><label for="cb-hero-title" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Título</label><input id="cb-hero-title" type="text" wire:model="content.title" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-hero-subtitle" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Subtítulo</label><textarea id="cb-hero-subtitle" wire:model="content.subtitle" rows="3" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></textarea></div>
+    <div><label for="cb-hero-cta_text" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Texto del botón</label><input id="cb-hero-cta_text" type="text" wire:model="content.cta_text" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-hero-cta_link" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Enlace del botón</label><input id="cb-hero-cta_link" type="text" inputmode="url" wire:model="content.cta_link" placeholder="https://… o /ruta" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-hero-image" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Imagen (ruta en storage o URL)</label><input id="cb-hero-image" type="text" wire:model="content.image" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+</div>

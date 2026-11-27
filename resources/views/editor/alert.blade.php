@@ -1,0 +1,7 @@
+{{-- Editor de alert. Requiere en el formulario Livewire: $content, addItem(campo), removeItem(campo, índice). --}}
+<div class="space-y-4">
+    <div><label for="cb-alert-level" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Nivel</label><select id="cb-alert-level" wire:model="content.level" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"><option value="info">Información</option><option value="success">Novedad</option><option value="warning">Atención</option><option value="urgent">Urgente</option></select></div>
+    <div><label for="cb-alert-text" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Texto del aviso</label><textarea id="cb-alert-text" wire:model="content.text" rows="3" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></textarea></div>
+    <div><label for="cb-alert-link_text" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Texto del enlace</label><input id="cb-alert-link_text" type="text" wire:model="content.link_text" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-alert-link" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Enlace</label><input id="cb-alert-link" type="text" inputmode="url" wire:model="content.link" placeholder="https://… o /ruta" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+</div>

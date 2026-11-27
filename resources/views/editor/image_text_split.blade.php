@@ -1,0 +1,7 @@
+{{-- Editor de image_text_split. Requiere en el formulario Livewire: $content, addItem(campo), removeItem(campo, índice). --}}
+<div class="space-y-4">
+    <div><label for="cb-image_text_split-title" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Título</label><input id="cb-image_text_split-title" type="text" wire:model="content.title" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-image_text_split-body" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Contenido</label><textarea id="cb-image_text_split-body" wire:model="content.body" rows="6" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></textarea><p class="mt-1 text-xs text-zinc-400">Admite HTML básico: párrafos, negritas, listas y enlaces.</p></div>
+    <div><label for="cb-image_text_split-image" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Imagen (ruta en storage o URL)</label><input id="cb-image_text_split-image" type="text" wire:model="content.image" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-image_text_split-image_caption" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Epígrafe de la imagen</label><input id="cb-image_text_split-image_caption" type="text" wire:model="content.image_caption" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+</div>

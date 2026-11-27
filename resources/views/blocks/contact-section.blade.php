@@ -31,26 +31,34 @@
                     </p>
                 </div>
 
+                @php
+                    $contactEmail = $content['email'] ?? config('cms-blocks.contact.email');
+                    $contactPhone = $content['phone'] ?? config('cms-blocks.contact.phone');
+                @endphp
                 <div class="space-y-10">
+                    @if ($contactEmail)
                     <div class="flex items-center gap-8 group">
                         <div class="w-16 h-16 bg-white dark:bg-zinc-800 rounded-2xl flex items-center justify-center text-primary shadow-xl shadow-zinc-200/50 dark:shadow-none shrink-0 border border-zinc-100 dark:border-zinc-700 group-hover:scale-110 transition-all">
                             <x-heroicon-o-envelope-open class="w-8 h-8" />
                         </div>
                         <div>
                             <h4 class="font-black text-zinc-400 uppercase text-[10px] tracking-[0.3em] mb-2 italic">Correo Electrónico</h4>
-                            <p class="text-xl font-bold text-zinc-900 dark:text-white italic tracking-tight">{{ \App\Services\SettingService::get('contact_email') ?? 'contacto@ejemplo.com' }}</p>
+                            <p class="text-xl font-bold text-zinc-900 dark:text-white italic tracking-tight break-all select-all">{{ $contactEmail }}</p>
                         </div>
                     </div>
+                    @endif
 
+                    @if ($contactPhone)
                     <div class="flex items-center gap-8 group">
                         <div class="w-16 h-16 bg-white dark:bg-zinc-800 rounded-2xl flex items-center justify-center text-primary shadow-xl shadow-zinc-200/50 dark:shadow-none shrink-0 border border-zinc-100 dark:border-zinc-700 group-hover:scale-110 transition-all">
                             <x-heroicon-o-phone class="w-8 h-8" />
                         </div>
                         <div>
                             <h4 class="font-black text-zinc-400 uppercase text-[10px] tracking-[0.3em] mb-2 italic">Línea Directa</h4>
-                            <p class="text-xl font-bold text-zinc-900 dark:text-white italic tracking-tight">{{ \App\Services\SettingService::get('contact_phone') ?? '+54 11 0000 0000' }}</p>
+                            <p class="text-xl font-bold text-zinc-900 dark:text-white italic tracking-tight">{{ $contactPhone }}</p>
                         </div>
                     </div>
+                    @endif
                 </div>
             </x-cms-blocks::animation-wrapper>
 

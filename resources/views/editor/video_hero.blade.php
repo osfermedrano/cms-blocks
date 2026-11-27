@@ -1,0 +1,7 @@
+{{-- Editor de video_hero. Requiere en el formulario Livewire: $content, addItem(campo), removeItem(campo, índice). --}}
+<div class="space-y-4">
+    <div><label for="cb-video_hero-title" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Título</label><input id="cb-video_hero-title" type="text" wire:model="content.title" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-video_hero-subtitle" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Subtítulo</label><textarea id="cb-video_hero-subtitle" wire:model="content.subtitle" rows="3" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></textarea></div>
+    <div><label for="cb-video_hero-video_url" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">URL del video</label><input id="cb-video_hero-video_url" type="text" inputmode="url" wire:model="content.video_url" placeholder="https://… o /ruta" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-video_hero-video_type" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Origen</label><select id="cb-video_hero-video_type" wire:model="content.video_type" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"><option value="youtube">YouTube</option><option value="local">Archivo propio</option></select></div>
+</div>

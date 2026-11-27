@@ -1,0 +1,8 @@
+{{-- Editor de contact_section. Requiere en el formulario Livewire: $content, addItem(campo), removeItem(campo, índice). --}}
+<div class="space-y-4">
+    <div><label for="cb-contact_section-badge" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Etiqueta superior</label><input id="cb-contact_section-badge" type="text" wire:model="content.badge" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-contact_section-title" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Título</label><input id="cb-contact_section-title" type="text" wire:model="content.title" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-contact_section-subtitle" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Subtítulo</label><textarea id="cb-contact_section-subtitle" wire:model="content.subtitle" rows="3" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></textarea></div>
+    <div><label for="cb-contact_section-email" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Correo (vacío = el de la config)</label><input id="cb-contact_section-email" type="text" wire:model="content.email" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+    <div><label for="cb-contact_section-phone" class="mb-1 block text-[10px] font-black uppercase tracking-widest text-zinc-400">Teléfono (vacío = el de la config)</label><input id="cb-contact_section-phone" type="text" wire:model="content.phone" class="w-full rounded-lg border border-zinc-200 px-3 py-2 text-sm"></div>
+</div>

@@ -1,0 +1,26 @@
+/*
+ * Utilidades compartidas de osfermedrano/cms-blocks (Tailwind v4).
+ * En el app.css del proyecto:
+ *   @import "../../vendor/osfermedrano/cms-blocks/resources/css/cms-blocks.css";
+ *   @source "../../vendor/osfermedrano/cms-blocks/resources/views";
+ *
+ * El proyecto define --color-primary y --color-secondary en su @theme.
+ */
+
+@utility animate-mesh {
+    background-size: 200% 200%;
+    animation: cms-blocks-mesh 15s ease infinite;
+}
+
+@keyframes cms-blocks-mesh {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-mesh,
+    .animate-marquee {
+        animation: none !important;
+    }
+}
